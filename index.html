@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🃏 Flashcard Studio - Psicologia & Instagram</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <h1 class="app-title">🃏 Flashcard Studio - Psicologia & Instagram</h1>
+                <div class="header-controls">
+                    <div class="filter-group">
+                        <select class="form-control filter-select" id="tipoFilter">
+                            <option value="">Tutti i Tipi</option>
+                            <option value="Gancio Testuale">Ganci Testuali</option>
+                            <option value="Tecnica Terapeutica">Tecniche Terapeutiche</option>
+                            <option value="Debunking Scientifico">Debunking Scientifico</option>
+                            <option value="Formula Titoli">Formule Titoli</option>
+                        </select>
+                        <select class="form-control filter-select" id="categoriaFilter">
+                            <option value="">Tutte le Categorie</option>
+                        </select>
+                    </div>
+                    <div class="study-mode-toggle">
+                        <button class="btn btn--outline" id="studyModeBtn">
+                            <i class="fas fa-random"></i> Casuale
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Progress Bar -->
+        <div class="progress-section">
+            <div class="container">
+                <div class="progress-info">
+                    <span class="progress-text" id="progressText">Flashcard 1 di 10</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-percentage" id="progressPercentage">10%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Flashcard Area -->
+        <main class="main-content">
+            <div class="container">
+                <div class="flashcard-container">
+                    <div class="flashcard" id="flashcard">
+                        <div class="flashcard-inner">
+                            <!-- Fronte -->
+                            <div class="flashcard-front">
+                                <div class="flashcard-id" id="cardId">G01</div>
+                                <div class="flashcard-content">
+                                    <h2 class="flashcard-title" id="frontContent">GANCIO ISPIRAZIONE - TRASFORMAZIONE</h2>
+                                </div>
+                                <div class="flip-hint">
+                                    <i class="fas fa-undo"></i>
+                                    <span>Clicca per girare</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Retro -->
+                            <div class="flashcard-back">
+                                <div class="flashcard-id" id="cardIdBack">G01</div>
+                                <div class="flashcard-content">
+                                    <p class="flashcard-text" id="backContent">Sara aveva attacchi di panico ogni giorno... oggi è una manager di successo. Ecco cosa è cambiato.</p>
+                                </div>
+                                <div class="flip-hint">
+                                    <i class="fas fa-undo"></i>
+                                    <span>Clicca per girare</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Controls -->
+                <div class="navigation-controls">
+                    <button class="btn btn--secondary nav-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                        Precedente
+                    </button>
+                    
+                    <button class="btn btn--primary flip-btn" id="flipBtn">
+                        <i class="fas fa-undo"></i>
+                        Gira Carta
+                    </button>
+                    
+                    <button class="btn btn--secondary nav-btn" id="nextBtn">
+                        Successiva
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- Study Buttons -->
+                <div class="study-controls">
+                    <button class="btn study-btn study-btn--easy" id="easyBtn">
+                        <i class="fas fa-smile"></i>
+                        Facile
+                    </button>
+                    <button class="btn study-btn study-btn--medium" id="mediumBtn">
+                        <i class="fas fa-meh"></i>
+                        Medio
+                    </button>
+                    <button class="btn study-btn study-btn--hard" id="hardBtn">
+                        <i class="fas fa-frown"></i>
+                        Difficile
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer Statistics -->
+        <footer class="footer">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-value" id="studiedToday">0</div>
+                        <div class="stat-label">Studiate oggi</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="accuracy">0%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="totalCards">10</div>
+                        <div class="stat-label">Totale flashcard</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="easyCount">0</div>
+                        <div class="stat-label">Facili</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
